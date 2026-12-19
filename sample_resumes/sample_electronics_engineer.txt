@@ -1,0 +1,21 @@
+Divya Menon
+Embedded Systems Engineer | divya.menon96@gmail.com | +91 97390 88776 | Bengaluru
+
+SUMMARY
+Electronics engineer with 2 years in embedded firmware and board bring-up. Works from schematic to tested prototype.
+
+SKILLS
+Embedded C, ARM Cortex, microcontrollers, RTOS, I2C, SPI, UART, PCB design, Altium Designer, Verilog, FPGA, oscilloscope, digital electronics, IoT, firmware development, circuit simulation.
+
+EXPERIENCE
+Embedded Engineer - Sensor Products Startup (2024 - Present)
+- Wrote embedded C firmware for ARM Cortex boards using I2C and SPI sensors.
+- Designed a four-layer PCB in Altium Designer and debugged it with an oscilloscope.
+- Built an RTOS based motor controller with UART diagnostics.
+
+PROJECTS
+Smart energy meter: ARM Cortex board reporting readings over MQTT.
+FPGA image filter: Verilog convolution filter running at 100 MHz.
+
+EDUCATION
+B.Tech in Electronics and Communication Engineering - NIT Surathkal, 2024

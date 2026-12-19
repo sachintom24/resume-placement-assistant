@@ -1,0 +1,26 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Private API keys and secrets
+secrets.toml
+.streamlit/secrets.toml
+
+# System files
+desktop.ini
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Model temporary files
+*.tmp

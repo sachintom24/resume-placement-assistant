@@ -1,0 +1,21 @@
+Kiran Patil
+Electrical Engineer | kiran.patil94@gmail.com | +91 98220 55667 | Pune
+
+SUMMARY
+Graduate engineer trainee with a year of substation and panel experience. Comfortable with power systems studies, protection relays and PLC based motor control.
+
+SKILLS
+Power systems, ETAP, AutoCAD Electrical, MATLAB, switchgear, transformers, protection relays, load flow analysis, short circuit analysis, motor control, PLC, SCADA, earthing design, cable sizing, single line diagrams, solar PV, energy audit.
+
+EXPERIENCE
+Graduate Engineer Trainee - Power Distribution Utility (2025 - Present)
+- Prepared single line diagrams and cable schedules using AutoCAD Electrical.
+- Supported testing and commissioning of HT/LT panels and 11 kV switchgear.
+- Ran short circuit and load flow studies in ETAP to rebalance a feeder.
+
+PROJECTS
+Rooftop solar design: sized strings, cables and protection for a 250 kWp system.
+PLC conveyor retrofit: replaced relay logic with PLC control and reduced downtime.
+
+EDUCATION
+B.Tech in Electrical Engineering - College of Engineering Pune, 2025

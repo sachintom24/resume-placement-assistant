@@ -1,0 +1,1664 @@
+{
+  "_note": "Company profiles (CTC, eligibility, rounds) are illustrative sample data; replace them with your placement cell's real figures. The `drives` array holds hand-checked off-campus hiring information. Entries marked verified=true were checked against the company's own careers channel on the date in `drives_last_checked`; entries marked verified=false were added without a confirmed live source and say so. This file is NOT live: for current openings use the Live openings tab (live_jobs.py), and always confirm on the official portal before applying.",
+  "companies": [
+    {
+      "name": "TCS",
+      "aliases": [
+        "tcs",
+        "tata consultancy services",
+        "tata consultancy",
+        "ninja",
+        "digital"
+      ],
+      "type": "IT Services",
+      "hq": "Mumbai",
+      "locations": [
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Pune",
+        "Kolkata"
+      ],
+      "about": "India's largest IT services company, offering consulting, application development, cloud and BPS across banking, retail, healthcare and more.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Data Analyst",
+        "Business Analyst",
+        "Network Engineer",
+        "DevOps Engineer"
+      ],
+      "ctc_lpa": "3.4 - 3.6 (Ninja), ~7 (Digital), ~9 - 11 (Prime)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 1,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "TCS NQT (aptitude, reasoning, verbal, coding)",
+        "Technical interview",
+        "Managerial round",
+        "HR interview"
+      ],
+      "skills": [
+        "Core Java or Python",
+        "SQL basics",
+        "OOP",
+        "Aptitude and verbal ability"
+      ],
+      "tips": [
+        "NQT scores decide the Ninja / Digital / Prime track, so prepare the advanced coding section if you want Digital or Prime.",
+        "Be ready to explain your final year project end to end.",
+        "Willingness to relocate is asked in HR, so have a clear answer."
+      ],
+      "official_portal_query": "TCS NQT registration official site:tcsion.com"
+    },
+    {
+      "name": "Infosys",
+      "aliases": [
+        "infosys",
+        "infy",
+        "infosys springboard",
+        "specialist programmer"
+      ],
+      "type": "IT Services",
+      "hq": "Bengaluru",
+      "locations": [
+        "Bengaluru",
+        "Mysuru",
+        "Pune",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "about": "Global consulting and digital services company. Freshers train at the Mysuru campus before project allocation.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Data Analyst",
+        "Business Analyst",
+        "Machine Learning Engineer",
+        "Data Scientist"
+      ],
+      "ctc_lpa": "3.6 (Systems Engineer), ~6.25 (Digital Specialist), ~9.5 (Specialist Programmer)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online assessment (reasoning, maths, verbal, pseudo-code)",
+        "Technical + HR interview"
+      ],
+      "skills": [
+        "Logical reasoning",
+        "Pseudo-code and output prediction",
+        "One programming language",
+        "DBMS basics"
+      ],
+      "tips": [
+        "The online test is sectional-cutoff based, so do not neglect any section.",
+        "Specialist Programmer track needs strong DSA and competitive-coding practice."
+      ],
+      "official_portal_query": "Infosys careers off campus freshers site:infosys.com"
+    },
+    {
+      "name": "Wipro",
+      "aliases": [
+        "wipro",
+        "wipro turbo",
+        "wipro elite",
+        "nlth"
+      ],
+      "type": "IT Services",
+      "hq": "Bengaluru",
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Kolkata"
+      ],
+      "about": "IT, consulting and business process services company with a large fresher hiring programme (Elite NLTH and Turbo).",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Network Engineer",
+        "DevOps Engineer",
+        "Business Analyst"
+      ],
+      "ctc_lpa": "3.5 (Elite), ~6.5 (Turbo)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online assessment (aptitude, verbal, coding, written communication essay)",
+        "Technical interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Aptitude",
+        "Essay writing",
+        "Basic programming",
+        "Communication"
+      ],
+      "tips": [
+        "There is a written essay, so practice 150-200 word structured essays under time.",
+        "Have clarity on the fundamentals of one language and DBMS."
+      ],
+      "official_portal_query": "Wipro Elite NLTH careers site:careers.wipro.com"
+    },
+    {
+      "name": "Accenture",
+      "aliases": [
+        "accenture",
+        "acn",
+        "ase",
+        "advanced ase"
+      ],
+      "type": "IT Services / Consulting",
+      "hq": "Dublin / Bengaluru",
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Mumbai"
+      ],
+      "about": "Global professional services company in strategy, technology and operations. Associate Software Engineer (ASE) is the main fresher role.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Data Analyst",
+        "DevOps Engineer",
+        "Business Analyst",
+        "Network Engineer",
+        "HR Recruiter"
+      ],
+      "ctc_lpa": "4.5 (ASE), ~6.5 - 8 (Advanced ASE)",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "min_percentage": 65,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Cognitive and technical assessment (MCQ + pseudo-code)",
+        "Coding round",
+        "Communication assessment",
+        "Interview"
+      ],
+      "skills": [
+        "Cloud fundamentals",
+        "Networking basics",
+        "Coding",
+        "English communication"
+      ],
+      "tips": [
+        "Communication is assessed separately, so speak clearly and in full sentences.",
+        "Learn the basics of cloud (AWS / Azure) as it is asked commonly."
+      ],
+      "official_portal_query": "Accenture India careers off campus site:accenture.com"
+    },
+    {
+      "name": "Cognizant",
+      "aliases": [
+        "cognizant",
+        "cts",
+        "genc",
+        "genc next",
+        "genc elevate"
+      ],
+      "type": "IT Services",
+      "hq": "Teaneck, USA / Chennai",
+      "locations": [
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Kochi"
+      ],
+      "about": "IT services and consulting company with GenC, GenC Next and GenC Elevate fresher programmes.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Data Analyst",
+        "Business Analyst",
+        "Data Scientist"
+      ],
+      "ctc_lpa": "~4 - 4.5 (GenC), ~6.75 (GenC Next), ~7.5 (GenC Elevate)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online assessment (aptitude, logical, verbal, coding)",
+        "Technical interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Python or Java",
+        "SQL",
+        "Data structures basics"
+      ],
+      "tips": [
+        "GenC Next and Elevate need the higher coding score, so attempt both coding questions.",
+        "Prepare SQL joins and group-by queries; they appear often."
+      ],
+      "official_portal_query": "Cognizant GenC careers site:careers.cognizant.com"
+    },
+    {
+      "name": "Capgemini",
+      "aliases": [
+        "capgemini",
+        "cap gemini",
+        "capg"
+      ],
+      "type": "IT Services / Consulting",
+      "hq": "Paris / Mumbai",
+      "locations": [
+        "Bengaluru",
+        "Mumbai",
+        "Pune",
+        "Chennai",
+        "Noida"
+      ],
+      "about": "Consulting, technology and engineering services firm. Freshers join as Analyst or Senior Analyst (exceller).",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Network Engineer",
+        "DevOps Engineer",
+        "Data Analyst",
+        "Android Developer"
+      ],
+      "ctc_lpa": "~4 - 4.25 (Analyst), ~7.5 - 9 (Exceller)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "ECE",
+          "EEE",
+          "MCA"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Game-based aptitude",
+        "Pseudo-code and technical MCQs",
+        "Voice / communication round",
+        "Technical + HR interview"
+      ],
+      "skills": [
+        "Pseudo-code",
+        "Networking and OS basics",
+        "Communication"
+      ],
+      "tips": [
+        "The game-based aptitude is timed, so practice similar puzzles beforehand.",
+        "Know OS, DBMS and networking basics for the technical interview."
+      ],
+      "official_portal_query": "Capgemini Exceller off campus careers site:capgemini.com"
+    },
+    {
+      "name": "Amazon",
+      "aliases": [
+        "amazon",
+        "aws",
+        "amzn",
+        "sde"
+      ],
+      "type": "Product",
+      "hq": "Seattle, USA",
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "about": "Global e-commerce and cloud company. Campus hiring is for SDE-1 roles with a strong focus on DSA and leadership principles.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "DevOps Engineer"
+      ],
+      "ctc_lpa": "~25 - 45 (SDE-1, total compensation)",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "min_percentage": 70,
+        "max_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "ECE",
+          "MCA"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online coding assessment (2 DSA problems) + work-style survey",
+        "2-3 technical interviews (DSA, design basics)",
+        "Bar-raiser round with leadership principles"
+      ],
+      "skills": [
+        "Arrays, strings, trees, graphs, DP",
+        "Time and space complexity",
+        "OOP and low-level design",
+        "Amazon Leadership Principles"
+      ],
+      "tips": [
+        "Prepare 6-8 STAR stories mapped to Leadership Principles like Customer Obsession and Ownership.",
+        "Think aloud, state assumptions and discuss complexity before coding.",
+        "Practice medium-level problems on LeetCode by topic."
+      ],
+      "official_portal_query": "Amazon jobs India student programs site:amazon.jobs"
+    },
+    {
+      "name": "Flipkart",
+      "aliases": [
+        "flipkart",
+        "fk",
+        "flipkart grid"
+      ],
+      "type": "Product",
+      "hq": "Bengaluru",
+      "locations": [
+        "Bengaluru"
+      ],
+      "about": "Indian e-commerce major. Hires through Flipkart GRiD (a coding and engineering challenge) and campus drives for SDE-1.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "Data Analyst",
+        "Android Developer"
+      ],
+      "ctc_lpa": "~20 - 32 (SDE-1, total compensation)",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "min_percentage": 65,
+        "max_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "ECE",
+          "MCA"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online coding round",
+        "Machine coding / low-level design",
+        "Data structures and algorithms interviews",
+        "Hiring manager round"
+      ],
+      "skills": [
+        "DSA",
+        "Low-level design",
+        "System design basics",
+        "Projects deep-dive"
+      ],
+      "tips": [
+        "Machine-coding rounds test clean, extensible code, so practice designing a parking lot, splitwise or a cache.",
+        "Be ready to justify every technology choice in your projects."
+      ],
+      "official_portal_query": "Flipkart careers off campus site:flipkartcareers.com"
+    },
+    {
+      "name": "Deloitte",
+      "aliases": [
+        "deloitte",
+        "deloitte usi",
+        "deloitte india"
+      ],
+      "type": "Consulting",
+      "hq": "London / Hyderabad",
+      "locations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "about": "Big-4 professional services firm. Fresher hiring includes Analyst roles in technology consulting, analytics and cyber.",
+      "roles": [
+        "Data Analyst",
+        "Business Analyst",
+        "Data Scientist",
+        "Network Engineer",
+        "DevOps Engineer",
+        "HR Recruiter"
+      ],
+      "ctc_lpa": "~7 - 8 (Analyst)",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "min_percentage": 65,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and technical assessment",
+        "Group discussion / case study",
+        "Technical interview",
+        "HR / partner interview"
+      ],
+      "skills": [
+        "SQL and Excel",
+        "Case-study thinking",
+        "Communication",
+        "Business awareness"
+      ],
+      "tips": [
+        "Structure case answers: clarify, framework, analysis, recommendation.",
+        "Keep up with current business news for GD and HR rounds."
+      ],
+      "official_portal_query": "Deloitte India careers off campus site:deloitte.com"
+    },
+    {
+      "name": "Zoho",
+      "aliases": [
+        "zoho",
+        "zoho corp",
+        "zoho corporation"
+      ],
+      "type": "Product",
+      "hq": "Chennai",
+      "locations": [
+        "Chennai",
+        "Tenkasi"
+      ],
+      "about": "Indian SaaS company known for a program-heavy selection where you write real programs rather than only MCQs.",
+      "roles": [
+        "Java Developer",
+        "Web Developer",
+        "Network Engineer",
+        "DevOps Engineer",
+        "Android Developer"
+      ],
+      "ctc_lpa": "~6 - 8",
+      "eligibility": {
+        "min_cgpa": 0,
+        "min_percentage": 0,
+        "max_backlogs": 99,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Aptitude / C output-based test",
+        "Programming round (multiple programs)",
+        "Advanced programming / design round",
+        "Technical HR interview"
+      ],
+      "skills": [
+        "Strong logic building",
+        "Any one language in depth (C, C++, Java, Python)",
+        "Pattern and string problems",
+        "Basic OOP design"
+      ],
+      "tips": [
+        "Zoho does not insist on percentage cutoffs; problem-solving ability is what matters.",
+        "Practice writing complete, working programs on paper or a plain editor without autocomplete."
+      ],
+      "official_portal_query": "Zoho careers off campus site:zoho.com"
+    },
+    {
+      "name": "Hindustan Unilever (HUL)",
+      "aliases": [
+        "hul",
+        "hindustan unilever",
+        "unilever"
+      ],
+      "type": "FMCG",
+      "hq": "Mumbai",
+      "locations": [
+        "Mumbai",
+        "Bengaluru",
+        "Gurugram",
+        "Chennai"
+      ],
+      "about": "Leading FMCG company selling household, personal care, and food products, with major campus hiring for marketing, sales, and content roles. Marketing Manager track prefers MBA candidates.",
+      "roles": [
+        "Marketing Manager",
+        "Sales Executive",
+        "Content Writer"
+      ],
+      "ctc_lpa": "6 - 12 (Management Trainee), ~4 - 6 (Sales/Content)",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and psychometric test",
+        "Case study / group discussion",
+        "Business case interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Market research and analytics",
+        "Communication and presentation",
+        "Basic case-study / business reasoning",
+        "CRM or campaign tools (for Marketing/Sales roles)"
+      ],
+      "tips": [
+        "Practise FMCG-style case studies (market entry, brand launch, pricing).",
+        "Be ready to discuss a favourite ad campaign and why it works.",
+        "Show comfort with numbers even in non-technical rounds."
+      ],
+      "official_portal_query": "Hindustan Unilever careers UFLP site:hul.co.in"
+    },
+    {
+      "name": "Larsen & Toubro (L&T)",
+      "aliases": [
+        "l&t",
+        "larsen and toubro",
+        "larsen & toubro"
+      ],
+      "type": "Engineering & Construction",
+      "hq": "Mumbai",
+      "locations": [
+        "Mumbai",
+        "Chennai",
+        "Vadodara",
+        "Delhi NCR"
+      ],
+      "about": "Major Indian engineering, construction, and manufacturing conglomerate hiring mechanical, civil and electrical engineers across infrastructure and heavy engineering projects.",
+      "roles": [
+        "Mechanical Engineer",
+        "Civil Engineer",
+        "Electrical Engineer"
+      ],
+      "ctc_lpa": "4.5 - 7 (Graduate Engineer Trainee)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 1,
+        "branches": [
+          "Mechanical",
+          "Civil",
+          "EEE"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online technical + aptitude test",
+        "Technical interview (core subjects + CAD tools)",
+        "HR interview"
+      ],
+      "skills": [
+        "Core subject fundamentals (thermodynamics / structural analysis)",
+        "CAD tools (AutoCAD, SolidWorks, STAAD Pro)",
+        "Site/project exposure through internships"
+      ],
+      "tips": [
+        "Revise core engineering subjects thoroughly; technical rounds go deep.",
+        "Mention any internship or site-visit exposure explicitly.",
+        "Be ready to sketch or explain a design/drawing on the spot."
+      ],
+      "official_portal_query": "Larsen Toubro careers GET off campus site:larsentoubro.com"
+    },
+    {
+      "name": "EY (Ernst & Young)",
+      "aliases": [
+        "ey",
+        "ernst and young",
+        "ernst & young"
+      ],
+      "type": "Consulting / Finance",
+      "hq": "London (India HQ: Gurugram)",
+      "locations": [
+        "Gurugram",
+        "Bengaluru",
+        "Mumbai",
+        "Hyderabad"
+      ],
+      "about": "Global professional services firm hiring for financial analysis, audit, tax, and business consulting roles. Financial Analyst track prefers Commerce/Finance backgrounds.",
+      "roles": [
+        "Financial Analyst",
+        "Business Analyst",
+        "Data Analyst"
+      ],
+      "ctc_lpa": "5 - 9 (Analyst), ~12+ (Consulting)",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "min_percentage": 65,
+        "max_backlogs": 0,
+        "branches": "All",
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and case-based assessment",
+        "Group discussion",
+        "Technical/case interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Financial statement analysis",
+        "Excel and basic financial modeling",
+        "Structured case-solving",
+        "Communication and client-readiness"
+      ],
+      "tips": [
+        "Practise structured case interviews (profitability, market-sizing).",
+        "Brush up on basic accounting and financial ratios.",
+        "Current affairs in business/finance often come up in HR rounds."
+      ],
+      "official_portal_query": "EY India careers GDS off campus site:ey.com"
+    },
+    {
+      "name": "Apollo Hospitals",
+      "aliases": [
+        "apollo hospitals",
+        "apollo hospital",
+        "apollo"
+      ],
+      "type": "Healthcare",
+      "hq": "Chennai",
+      "locations": [
+        "Chennai",
+        "Hyderabad",
+        "Bengaluru",
+        "Delhi",
+        "Kolkata"
+      ],
+      "about": "Large private hospital network recruiting staff nurses, clinical pharmacists and support staff across its hospitals.",
+      "roles": [
+        "Staff Nurse",
+        "Pharmacist"
+      ],
+      "ctc_lpa": "2.4 - 4.2 (Staff Nurse), 3.0 - 4.5 (Pharmacist)",
+      "eligibility": {
+        "min_cgpa": 0,
+        "min_percentage": 50,
+        "max_backlogs": 0,
+        "branches": [
+          "Nursing",
+          "Pharmacy"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Application and document check",
+        "Written test (nursing or pharmacy fundamentals)",
+        "Clinical / technical interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Nursing fundamentals or pharmacology",
+        "Basic Life Support",
+        "Patient communication",
+        "State council registration"
+      ],
+      "tips": [
+        "Carry your council registration and internship certificates to the interview.",
+        "Be ready for situational questions on patient safety and handover.",
+        "Know the common emergency drug doses and BLS steps."
+      ],
+      "official_portal_query": "Apollo Hospitals nurse recruitment official site:apollohospitals.com"
+    },
+    {
+      "name": "Fortis Healthcare",
+      "aliases": [
+        "fortis healthcare",
+        "fortis hospital",
+        "fortis"
+      ],
+      "type": "Healthcare",
+      "hq": "Gurugram",
+      "locations": [
+        "Delhi NCR",
+        "Mumbai",
+        "Bengaluru",
+        "Mohali"
+      ],
+      "about": "Multi-speciality hospital chain hiring nurses and pharmacists for ward, ICU and OT roles.",
+      "roles": [
+        "Staff Nurse",
+        "Pharmacist"
+      ],
+      "ctc_lpa": "2.2 - 4.0 (Staff Nurse), 2.8 - 4.2 (Pharmacist)",
+      "eligibility": {
+        "min_cgpa": 0,
+        "min_percentage": 50,
+        "max_backlogs": 0,
+        "branches": [
+          "Nursing",
+          "Pharmacy"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online application",
+        "Written assessment",
+        "Technical interview with nursing superintendent",
+        "HR interview"
+      ],
+      "skills": [
+        "Clinical procedures",
+        "Infection control",
+        "Medication safety",
+        "Documentation"
+      ],
+      "tips": [
+        "Revise infection control, IV therapy and medication calculations.",
+        "Practise explaining a procedure step by step.",
+        "Show any ICU or emergency internship exposure."
+      ],
+      "official_portal_query": "Fortis Healthcare careers nursing official site:fortishealthcare.com"
+    },
+    {
+      "name": "Manipal Hospitals",
+      "aliases": [
+        "manipal hospitals",
+        "manipal hospital",
+        "manipal"
+      ],
+      "type": "Healthcare",
+      "hq": "Bengaluru",
+      "locations": [
+        "Bengaluru",
+        "Mangaluru",
+        "Jaipur",
+        "Delhi",
+        "Vijayawada"
+      ],
+      "about": "Hospital group with a large nursing intake across its Karnataka and north India hospitals.",
+      "roles": [
+        "Staff Nurse",
+        "Pharmacist"
+      ],
+      "ctc_lpa": "2.4 - 3.8 (Staff Nurse), 2.8 - 4.0 (Pharmacist)",
+      "eligibility": {
+        "min_cgpa": 0,
+        "min_percentage": 50,
+        "max_backlogs": 0,
+        "branches": [
+          "Nursing",
+          "Pharmacy"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Resume screening",
+        "Written test",
+        "Panel interview",
+        "HR and document verification"
+      ],
+      "skills": [
+        "Bedside nursing skills",
+        "Basic Life Support",
+        "Communication in English and the local language"
+      ],
+      "tips": [
+        "Prepare for scenario questions such as a patient deteriorating on the ward.",
+        "Revise your internship log.",
+        "Be clear on shift-work expectations."
+      ],
+      "official_portal_query": "Manipal Hospitals careers nurse official site:manipalhospitals.com"
+    },
+    {
+      "name": "Sun Pharma",
+      "aliases": [
+        "sun pharma",
+        "sun pharmaceutical",
+        "sun pharmaceuticals"
+      ],
+      "type": "Pharmaceuticals",
+      "hq": "Mumbai",
+      "locations": [
+        "Mumbai",
+        "Vadodara",
+        "Baddi",
+        "Halol"
+      ],
+      "about": "Pharmaceutical manufacturer hiring B.Pharm and M.Pharm graduates for quality, production, regulatory and pharmacovigilance work.",
+      "roles": [
+        "Pharmacist"
+      ],
+      "ctc_lpa": "3.0 - 5.0 (Executive / Trainee)",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "min_percentage": 60,
+        "max_backlogs": 0,
+        "branches": [
+          "Pharmacy"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online screening test",
+        "Technical interview (formulation, QA or QC)",
+        "HR interview"
+      ],
+      "skills": [
+        "GMP and GLP basics",
+        "Pharmaceutical analysis",
+        "Regulatory documentation"
+      ],
+      "tips": [
+        "Know the difference between QA and QC and which you want.",
+        "Revise GMP, validation and deviation handling.",
+        "Be ready to relocate to plant locations."
+      ],
+      "official_portal_query": "Sun Pharma careers freshers official site:sunpharma.com"
+    },
+    {
+      "name": "Siemens",
+      "aliases": [
+        "siemens",
+        "siemens india"
+      ],
+      "type": "Engineering & Technology",
+      "hq": "Munich (India HQ: Mumbai)",
+      "locations": [
+        "Mumbai",
+        "Bengaluru",
+        "Pune",
+        "Vadodara"
+      ],
+      "about": "Industrial technology company hiring electrical, electronics and mechanical graduates for automation, power and building technology.",
+      "roles": [
+        "Electrical Engineer",
+        "Electronics Engineer",
+        "Mechanical Engineer"
+      ],
+      "ctc_lpa": "6.0 - 9.0 (Graduate Engineer Trainee)",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "min_percentage": 70,
+        "max_backlogs": 0,
+        "branches": [
+          "EEE",
+          "ECE",
+          "Mechanical"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and core technical test",
+        "Technical interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Core electrical or electronics subjects",
+        "PLC / automation basics",
+        "Aptitude"
+      ],
+      "tips": [
+        "Core subject depth matters more than coding here.",
+        "Be ready to explain your final year project circuit or control logic.",
+        "Revise network theorems, machines and control systems."
+      ],
+      "official_portal_query": "Siemens India graduate engineer trainee careers official site:siemens.com"
+    },
+    {
+      "name": "Tata Power",
+      "aliases": [
+        "tata power",
+        "tata power company"
+      ],
+      "type": "Energy & Utilities",
+      "hq": "Mumbai",
+      "locations": [
+        "Mumbai",
+        "Jamshedpur",
+        "Delhi",
+        "Odisha"
+      ],
+      "about": "Power generation, transmission and distribution company recruiting graduate engineer trainees in electrical and related branches.",
+      "roles": [
+        "Electrical Engineer",
+        "Mechanical Engineer"
+      ],
+      "ctc_lpa": "5.0 - 8.0 (Graduate Engineer Trainee)",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "min_percentage": 65,
+        "max_backlogs": 0,
+        "branches": [
+          "EEE",
+          "Mechanical"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and technical test",
+        "Group discussion",
+        "Technical interview (power systems)",
+        "HR interview"
+      ],
+      "skills": [
+        "Power systems",
+        "Electrical machines",
+        "Switchgear and protection"
+      ],
+      "tips": [
+        "Revise transmission, per-unit system, fault analysis and protection.",
+        "Read about current renewable energy projects in India.",
+        "Expect questions on safety practices."
+      ],
+      "official_portal_query": "Tata Power graduate engineer trainee careers official site:tatapower.com"
+    },
+    {
+      "name": "Bosch",
+      "aliases": [
+        "bosch",
+        "bosch india",
+        "bosch global software"
+      ],
+      "type": "Engineering & Technology",
+      "hq": "Bengaluru",
+      "locations": [
+        "Bengaluru",
+        "Coimbatore",
+        "Nashik",
+        "Jaipur"
+      ],
+      "about": "Automotive and industrial technology company hiring electronics, electrical and mechanical engineers for embedded and hardware roles.",
+      "roles": [
+        "Electronics Engineer",
+        "Electrical Engineer",
+        "Mechanical Engineer"
+      ],
+      "ctc_lpa": "5.5 - 8.5 (Graduate Engineer Trainee)",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "min_percentage": 70,
+        "max_backlogs": 0,
+        "branches": [
+          "ECE",
+          "EEE",
+          "Mechanical"
+        ],
+        "grad_year": 2027
+      },
+      "rounds": [
+        "Online aptitude and domain test",
+        "Technical interview",
+        "HR interview"
+      ],
+      "skills": [
+        "Embedded C",
+        "Microcontroller peripherals",
+        "Circuit analysis",
+        "Automotive basics"
+      ],
+      "tips": [
+        "Practise Embedded C questions on pointers, volatile and bit manipulation.",
+        "Know CAN, I2C and SPI at protocol level.",
+        "Show a hands-on hardware project."
+      ],
+      "official_portal_query": "Bosch India fresher graduate trainee careers official site:bosch.in"
+    }
+  ],
+  "drives": [
+    {
+      "company": "TCS",
+      "rolling": false,
+      "date": "2026-10-19",
+      "registration_deadline": "2026-10-07",
+      "mode": "Online (remote-proctored) or in-centre",
+      "venue": "Your choice at registration: home/remote-proctored, or nearest TCS iON authorised exam centre",
+      "roles": "TCS NQT — IT & non-IT fresher roles (Ninja / Digital / Prime tracks)",
+      "note": "This is the live October 2026 TCS NQT cycle. TCS reopens a fresh cycle every 2–4 weeks, so if this window has closed, check TCS iON for the next one.",
+      "verified": true
+    },
+    {
+      "company": "Infosys",
+      "rolling": true,
+      "mode": "Online — apply anytime via the careers portal or InfyTQ",
+      "venue": "N/A — fully online application; test/interview scheduled after shortlisting",
+      "roles": "System Engineer / Specialist Programmer / Power Programmer (via HackWithInfy)",
+      "note": "Infosys off-campus hiring runs year-round through infosys.com/careers, the InfyTQ certification track, and the HackWithInfy coding contest — there is no fixed national test date.",
+      "verified": true
+    },
+    {
+      "company": "Wipro",
+      "rolling": true,
+      "mode": "Online, AMCAT-proctored test (Elite NLTH)",
+      "venue": "N/A — remote test; interview at a Wipro centre only if shortlisted",
+      "roles": "Project Engineer — all engineering branches",
+      "note": "Wipro's NLTH (National Level Talent Hunt) opens in unannounced batches through the year with no fixed national calendar. Set a job alert on Wipro's careers portal for 'Elite'.",
+      "verified": true
+    },
+    {
+      "company": "Accenture",
+      "rolling": true,
+      "mode": "Online assessment, then technical/HR interviews (virtual or in-person)",
+      "venue": "N/A — apply via careers portal; interview mode varies by drive",
+      "roles": "Associate Software Engineer (ASE) / Advanced ASE",
+      "note": "Accenture's off-campus drives typically cover the two most recently graduated batches and open periodically on the careers portal — no single fixed date.",
+      "verified": true
+    },
+    {
+      "company": "Cognizant",
+      "rolling": true,
+      "mode": "Online test + interview (in-person or virtual, varies by drive)",
+      "venue": "Announced per drive notification",
+      "roles": "GenC / GenC Pro / GenC Next — Programmer/Analyst Trainee",
+      "note": "Cognizant runs off-campus GenC hiring in batches (2026-batch hiring opened from Feb 2026 per its own campus brochure) — exact dates are announced drive-by-drive on the careers portal.",
+      "verified": true
+    },
+    {
+      "company": "Capgemini",
+      "rolling": true,
+      "mode": "Online assessment (Exceller off-campus programme)",
+      "venue": "N/A — apply online; interview mode varies by drive",
+      "roles": "Analyst / Senior Analyst (track decided by test score, not application route)",
+      "note": "Capgemini's Exceller off-campus programme runs 2–4 times a year with no fixed public calendar.",
+      "verified": true
+    },
+    {
+      "company": "Amazon",
+      "rolling": true,
+      "mode": "Fully online, rolling application review",
+      "venue": "N/A — apply directly at amazon.jobs; no physical drive",
+      "roles": "SDE-1, Operations/Process Associate",
+      "note": "Amazon reviews off-campus applications on a rolling basis with no fixed cutoff — apply as soon as you're eligible and re-check every few weeks.",
+      "verified": true
+    },
+    {
+      "company": "Zoho",
+      "rolling": true,
+      "mode": "In-person written test (aptitude + programming), announced per drive",
+      "venue": "Announced only when a drive is live (e.g. past drives at Estancia IT Park, Chennai) — check the specific notification",
+      "roles": "Software Developer / ML Engineering / Zoho Schools of Learning",
+      "note": "Zoho posts off-campus drives with a specific date and venue only when one is live. Its Zoho Schools of Learning programme has a confirmed next intake via 'Zestober' in October 2026.",
+      "verified": true
+    },
+    {
+      "company": "Flipkart",
+      "rolling": true,
+      "mode": "Check official careers page",
+      "venue": "N/A",
+      "roles": "SDE / Data / Product roles (varies by opening)",
+      "note": "No confirmed public off-campus drive at the time of writing (25 Sep 2026). Flipkart hires off-campus intermittently via its careers portal — monitor it directly.",
+      "verified": false
+    },
+    {
+      "company": "Deloitte",
+      "rolling": true,
+      "mode": "Check official careers page",
+      "venue": "N/A",
+      "roles": "Analyst roles (varies by opening)",
+      "note": "No confirmed public off-campus drive at the time of writing (25 Sep 2026). Monitor Deloitte India's careers site for fresher openings.",
+      "verified": false
+    },
+    {
+      "company": "Hindustan Unilever (HUL)",
+      "rolling": true,
+      "mode": "Check official careers page",
+      "venue": "N/A",
+      "roles": "Management Trainee / Sales / Marketing / Content roles",
+      "note": "Unilever's Future Leaders Programme runs annually worldwide with country-specific windows; we could not confirm the current India-specific application dates. Check hul.co.in/careers directly.",
+      "verified": false
+    },
+    {
+      "company": "Larsen & Toubro (L&T)",
+      "rolling": true,
+      "mode": "Check official careers page",
+      "venue": "N/A",
+      "roles": "Graduate Engineer Trainee (Mechanical/Civil)",
+      "note": "No confirmed public off-campus drive at the time of writing (25 Sep 2026). L&T's GET hiring is largely campus-driven; check larsentoubro.com/careers for off-campus openings.",
+      "verified": false
+    },
+    {
+      "company": "EY (Ernst & Young)",
+      "rolling": true,
+      "mode": "Check official careers page",
+      "venue": "N/A",
+      "roles": "Analyst (EY GDS) roles",
+      "note": "No confirmed public off-campus drive at the time of writing (25 Sep 2026). Check ey.com/careers for current EY GDS fresher openings.",
+      "verified": false
+    },
+    {
+      "company": "Apollo Hospitals",
+      "rolling": true,
+      "mode": "Walk-in or online application, then written test and interview",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Staff Nurse, Clinical Pharmacist",
+      "note": "Hospital groups recruit nurses continuously through their own portals and walk-in days. No dated drive was confirmed for this app, so check the careers page and your college placement cell.",
+      "verified": false
+    },
+    {
+      "company": "Fortis Healthcare",
+      "rolling": true,
+      "mode": "Online application, then written test and interview",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Staff Nurse, Pharmacist",
+      "note": "Hiring is hospital by hospital and year-round. No national date was confirmed; look at the careers portal for your city.",
+      "verified": false
+    },
+    {
+      "company": "Manipal Hospitals",
+      "rolling": true,
+      "mode": "Online application or campus visit announced by your institute",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Staff Nurse, Pharmacist",
+      "note": "Nursing intake runs in batches that are not published nationally. Ask your placement cell whether a campus visit is planned.",
+      "verified": false
+    },
+    {
+      "company": "Sun Pharma",
+      "rolling": true,
+      "mode": "Online application and interview",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Executive / Trainee (QA, QC, Production, Regulatory)",
+      "note": "Pharma manufacturers mostly hire through campus visits to pharmacy colleges and rolling portal listings. No fixed date was confirmed.",
+      "verified": false
+    },
+    {
+      "company": "Siemens",
+      "rolling": true,
+      "mode": "Online test and interviews, mostly via campus hiring",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Graduate Engineer Trainee (Electrical, Electronics, Mechanical)",
+      "note": "Siemens hires mainly through campus programmes plus listings on its careers portal. No off-campus date was confirmed.",
+      "verified": false
+    },
+    {
+      "company": "Tata Power",
+      "rolling": true,
+      "mode": "Online test, group discussion and interviews",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Graduate Engineer Trainee (Electrical, Mechanical)",
+      "note": "Graduate trainee hiring is announced on the Tata Power careers page and through campus visits. No off-campus date was confirmed.",
+      "verified": false
+    },
+    {
+      "company": "Bosch",
+      "rolling": true,
+      "mode": "Online test and interviews",
+      "venue": "N/A - apply through the careers portal; interview venue is shared after shortlisting",
+      "roles": "Graduate Engineer Trainee (Electronics, Electrical, Mechanical)",
+      "note": "Bosch hires through campus programmes and portal listings. No dated off-campus drive was confirmed.",
+      "verified": false
+    }
+  ],
+  "general_tips": {
+    "aptitude": [
+      "Practise quantitative topics that repeat every year: percentages, profit & loss, time-speed-distance, time & work, permutations, probability.",
+      "Do timed sectional mocks; most tests have sectional cutoffs, so being strong in one section will not save a zero in another.",
+      "For logical reasoning focus on seating arrangement, blood relations, coding-decoding, syllogisms and data sufficiency.",
+      "Improve verbal with reading comprehension, para-jumbles and error spotting: read one editorial daily."
+    ],
+    "coding": [
+      "Master arrays, strings, hashing, two pointers, sliding window, recursion, trees, graphs and basic DP.",
+      "Solve 2-3 problems daily on LeetCode / HackerRank / GeeksforGeeks; track patterns rather than problem counts.",
+      "Always state brute force first, then optimise and quote time and space complexity.",
+      "Practise in the language you will use in the test and know its standard library (collections, sorting with comparators)."
+    ],
+    "technical": [
+      "Revise core CS: OOP, DBMS (normalisation, joins, indexing, transactions), OS (process vs thread, deadlock, scheduling) and networking (OSI, TCP vs UDP, HTTP).",
+      "Be ready to go deep on every project on your resume: architecture, your contribution, challenges, what you would improve.",
+      "Write clean SQL by hand: joins, group by, having, subqueries, window functions.",
+      "If you do not know an answer, say so and reason aloud; interviewers value approach over memorised answers."
+    ],
+    "hr": [
+      "Prepare crisp answers for: Tell me about yourself, strengths and weaknesses, why this company, where do you see yourself in 5 years, why should we hire you.",
+      "Use the STAR method (Situation, Task, Action, Result) for behavioural questions like conflict, failure, leadership and deadlines.",
+      "Research the company: products, recent news, values, and the role you applied for.",
+      "Keep a 60-90 second self-introduction: education, key skills or project, and why this role. Do not read your resume aloud.",
+      "Have 2-3 genuine questions ready for the interviewer, e.g. about training, team structure and growth."
+    ],
+    "group discussion": [
+      "Open with a short definition or fact to set context if you can be first; otherwise add a new point rather than repeating others.",
+      "Be assertive but respectful: refer to others' points by name and build on them.",
+      "Quality beats quantity: 3-4 well-structured contributions score better than constant interruption.",
+      "Close with a brief summary if the panel allows it. Read current affairs, economy, technology and social topics."
+    ],
+    "resume": [
+      "Keep it to one page for freshers, with sections: Summary, Skills, Projects, Education, Certifications.",
+      "Use action verbs and numbers: 'Reduced page load time by 40%' beats 'worked on performance'.",
+      "Mirror keywords from the job description so ATS software can match you; use the Single Resume Intelligence tab for an ATS audit.",
+      "List only skills you can defend in an interview."
+    ],
+    "day_before": [
+      "Confirm the time, mode and venue or link; test your laptop, internet and webcam for online rounds.",
+      "Keep printed resume copies, ID card, marksheets and photos ready.",
+      "Dress in formal, comfortable clothes; reach 30 minutes early or log in 15 minutes early.",
+      "Sleep well. A rested mind beats a last-minute cram."
+    ]
+  },
+  "role_guidance": {
+    "Data Scientist": {
+      "focus": [
+        "Statistics and probability",
+        "Machine learning algorithms and metrics",
+        "Python, Pandas, SQL",
+        "Feature engineering and model evaluation",
+        "One or two end-to-end projects"
+      ],
+      "questions": [
+        "Explain bias-variance tradeoff.",
+        "How do you handle imbalanced data?",
+        "Difference between precision, recall and F1; when would you use each?",
+        "How does regularisation prevent overfitting?",
+        "Walk me through a project from data collection to deployment."
+      ],
+      "prep": [
+        "Build 2 portfolio projects with real datasets and publish on GitHub.",
+        "Practise SQL window functions and pandas group-by operations.",
+        "Be able to explain any model you list from intuition to maths."
+      ]
+    },
+    "Web Developer": {
+      "focus": [
+        "HTML, CSS, JavaScript (ES6+)",
+        "React or another framework",
+        "REST APIs and Node.js",
+        "Databases and authentication",
+        "Responsive design and performance"
+      ],
+      "questions": [
+        "Explain the event loop and closures in JavaScript.",
+        "Difference between var, let and const.",
+        "How does the virtual DOM work in React?",
+        "What is CORS and how do you fix a CORS error?",
+        "How would you optimise a slow web page?"
+      ],
+      "prep": [
+        "Deploy a full-stack project live and keep the link on your resume.",
+        "Practise building small UI components without a tutorial.",
+        "Learn Git workflow, branching and pull requests."
+      ]
+    },
+    "Machine Learning Engineer": {
+      "focus": [
+        "Python and ML libraries",
+        "Deep learning fundamentals",
+        "Model deployment (Flask/FastAPI, Docker)",
+        "MLOps basics",
+        "DSA for coding rounds"
+      ],
+      "questions": [
+        "How would you deploy and monitor a model in production?",
+        "Explain backpropagation.",
+        "What is data drift and how do you detect it?",
+        "Compare CNNs and transformers.",
+        "How do you reduce inference latency?"
+      ],
+      "prep": [
+        "Deploy at least one model as an API in a Docker container.",
+        "Know the maths: linear algebra, gradients, probability.",
+        "Read one or two papers relevant to your project and summarise them."
+      ]
+    },
+    "Android Developer": {
+      "focus": [
+        "Kotlin and Java",
+        "Android lifecycle and components",
+        "Jetpack Compose / XML layouts",
+        "MVVM, Room, Retrofit, Coroutines",
+        "Publishing an app"
+      ],
+      "questions": [
+        "Explain the Activity and Fragment lifecycle.",
+        "What is the difference between Service, WorkManager and Coroutines?",
+        "How does MVVM work and why use it?",
+        "How do you avoid memory leaks in Android?",
+        "Explain Room and how you handle offline data."
+      ],
+      "prep": [
+        "Publish or at least demo a complete app with clean architecture.",
+        "Practise Kotlin coroutines and Flow.",
+        "Know how to profile and reduce app startup time."
+      ]
+    },
+    "Data Analyst": {
+      "focus": [
+        "Advanced SQL",
+        "Excel (pivot tables, lookups)",
+        "Power BI or Tableau",
+        "Statistics basics",
+        "Storytelling with data"
+      ],
+      "questions": [
+        "Write a query for the second highest salary per department.",
+        "What is the difference between INNER, LEFT and FULL joins?",
+        "How would you clean a messy dataset?",
+        "Explain a KPI dashboard you built and its business impact.",
+        "How do you validate that an A/B test result is significant?"
+      ],
+      "prep": [
+        "Build a dashboard from a public dataset and explain the insights in 2 minutes.",
+        "Practise SQL daily on window functions and CTEs.",
+        "Prepare case questions like 'why did sales drop last month?'."
+      ]
+    },
+    "DevOps Engineer": {
+      "focus": [
+        "Linux and shell scripting",
+        "Docker and Kubernetes",
+        "CI/CD (Jenkins, GitHub Actions)",
+        "Terraform / Ansible",
+        "Cloud (AWS/Azure) and monitoring"
+      ],
+      "questions": [
+        "Explain the difference between a container and a VM.",
+        "How does a Kubernetes deployment roll out and roll back?",
+        "Describe a CI/CD pipeline you built.",
+        "What is Infrastructure as Code and why use it?",
+        "How do you troubleshoot a pod stuck in CrashLoopBackOff?"
+      ],
+      "prep": [
+        "Set up a full CI/CD pipeline for a small app using GitHub Actions and Docker.",
+        "Get an entry-level cloud certification (AWS Cloud Practitioner or Azure AZ-900).",
+        "Practise Linux commands: grep, awk, systemctl, netstat, journalctl."
+      ]
+    },
+    "Java Developer": {
+      "focus": [
+        "Core Java, collections, multithreading",
+        "OOP and design patterns",
+        "Spring Boot and Hibernate/JPA",
+        "SQL",
+        "Microservices basics"
+      ],
+      "questions": [
+        "Difference between HashMap and ConcurrentHashMap.",
+        "Explain how the JVM manages memory and garbage collection.",
+        "What are the SOLID principles?",
+        "How does Spring dependency injection work?",
+        "Difference between abstract class and interface."
+      ],
+      "prep": [
+        "Build a Spring Boot REST API with JPA and unit tests.",
+        "Solve collections and string problems in Java.",
+        "Revise exception handling and Java 8 streams."
+      ]
+    },
+    "Business Analyst": {
+      "focus": [
+        "Requirements gathering and documentation (BRD/FRD)",
+        "SQL and Excel",
+        "Process modelling and user stories",
+        "Stakeholder communication",
+        "Agile / Scrum"
+      ],
+      "questions": [
+        "How do you handle conflicting stakeholder requirements?",
+        "Write a user story with acceptance criteria.",
+        "Difference between functional and non-functional requirements.",
+        "How do you prioritise a backlog?",
+        "Explain a gap analysis you performed."
+      ],
+      "prep": [
+        "Practise case studies and structured problem solving.",
+        "Learn Jira and draw a BPMN process diagram for a real process.",
+        "Sharpen presentation and written communication."
+      ]
+    },
+    "Network Engineer": {
+      "focus": [
+        "OSI and TCP/IP",
+        "Routing and switching (OSPF, BGP, VLAN)",
+        "Subnetting",
+        "Firewalls and VPNs",
+        "CCNA-level troubleshooting"
+      ],
+      "questions": [
+        "Explain what happens when you type a URL into a browser.",
+        "Difference between TCP and UDP.",
+        "How does OSPF choose the best path?",
+        "What is a VLAN and why is it used?",
+        "How do you troubleshoot connectivity between two hosts?"
+      ],
+      "prep": [
+        "Practise labs in Cisco Packet Tracer or GNS3.",
+        "Do subnetting problems until they are quick.",
+        "Consider CCNA certification."
+      ]
+    },
+    "HR Recruiter": {
+      "focus": [
+        "Full-cycle recruitment",
+        "Sourcing and Boolean search",
+        "ATS tools",
+        "Interviewing and assessment",
+        "Labour law and HR policy basics"
+      ],
+      "questions": [
+        "How would you source a niche technical profile?",
+        "How do you reduce time-to-hire?",
+        "How do you handle a candidate who declines an offer?",
+        "What metrics do you track in recruiting?",
+        "Describe how you ensure diversity in hiring."
+      ],
+      "prep": [
+        "Practise Boolean search strings and LinkedIn Recruiter workflows.",
+        "Prepare numbers from your internships or projects (time-to-fill, offer acceptance).",
+        "Read up on employment law basics and DEI practices."
+      ]
+    },
+    "Marketing Manager": {
+      "focus": [
+        "Digital marketing fundamentals (SEO, SEM, social, email)",
+        "Marketing analytics and Google Analytics",
+        "Brand and campaign management",
+        "Marketing automation tools (HubSpot, CRM)",
+        "One or two measurable campaign case studies"
+      ],
+      "questions": [
+        "Walk me through a campaign you ran end-to-end and its results.",
+        "How do you measure marketing ROI?",
+        "How would you position a new product against competitors?",
+        "Explain the difference between SEO and SEM.",
+        "How do you decide where to allocate a limited marketing budget?"
+      ],
+      "prep": [
+        "Build a portfolio of 1-2 campaigns with clear before/after metrics.",
+        "Get comfortable reading Google Analytics and ad platform dashboards.",
+        "Practise explaining ROI and KPI tradeoffs in plain business terms."
+      ]
+    },
+    "Financial Analyst": {
+      "focus": [
+        "Financial statement analysis and accounting basics",
+        "Excel modeling (3-statement models, DCF)",
+        "Valuation and ratio analysis",
+        "Budgeting, forecasting, and variance analysis",
+        "Clear communication of financial insights to non-finance stakeholders"
+      ],
+      "questions": [
+        "Walk me through the three financial statements and how they link.",
+        "How would you value a company using DCF?",
+        "What is working capital and why does it matter?",
+        "Explain a time you found a discrepancy in a financial model.",
+        "How do you approach variance analysis for a monthly budget?"
+      ],
+      "prep": [
+        "Practise building a simple 3-statement model in Excel from scratch.",
+        "Be ready to explain any ratio (P/E, current ratio, ROE) intuitively.",
+        "Review basic GAAP/IFRS concepts and recent market/finance news."
+      ]
+    },
+    "Mechanical Engineer": {
+      "focus": [
+        "CAD tools (SolidWorks, AutoCAD, CATIA)",
+        "Core mechanics: thermodynamics, fluid mechanics, machine design",
+        "Manufacturing processes and GD&T",
+        "Finite Element Analysis (FEA) fundamentals",
+        "One or two hands-on design/prototype projects"
+      ],
+      "questions": [
+        "Walk me through a design project from concept to prototype.",
+        "Explain GD&T and why tolerancing matters in manufacturing.",
+        "How would you choose a material for a load-bearing component?",
+        "What is FEA used for and what are its limitations?",
+        "Describe a time you improved a manufacturing process."
+      ],
+      "prep": [
+        "Have at least one CAD project ready to walk through in detail.",
+        "Review core subjects: thermodynamics, strength of materials, fluid mechanics.",
+        "Practise explaining trade-offs between cost, manufacturability, and design."
+      ]
+    },
+    "Civil Engineer": {
+      "focus": [
+        "Structural analysis and design software (STAAD Pro, ETABS, Revit)",
+        "Construction management and site supervision basics",
+        "Estimation, costing, and quantity surveying",
+        "Building codes and safety compliance",
+        "One or two design or site-execution project examples"
+      ],
+      "questions": [
+        "Walk me through a structural design project you worked on.",
+        "How do you estimate quantities and costs for a construction project?",
+        "What building codes or standards are you familiar with?",
+        "Describe how you would handle a site safety issue.",
+        "Explain the difference between working stress and limit state design."
+      ],
+      "prep": [
+        "Be ready to discuss any structural or site project end-to-end.",
+        "Review basic surveying, estimation, and geotechnical concepts.",
+        "Practise explaining project planning tools like Primavera or MS Project."
+      ]
+    },
+    "Sales Executive": {
+      "focus": [
+        "Sales process and pipeline management",
+        "CRM tools (Salesforce or similar)",
+        "Negotiation and objection handling",
+        "Sales forecasting and target achievement",
+        "One or two concrete deal or account-growth stories"
+      ],
+      "questions": [
+        "Walk me through how you take a lead from first contact to closed deal.",
+        "Tell me about a deal you almost lost and how you saved it.",
+        "How do you handle a client who pushes back on price?",
+        "How do you prioritize your pipeline when you have limited time?",
+        "Describe your approach to hitting a quarterly sales target."
+      ],
+      "prep": [
+        "Prepare 2-3 STAR-format stories about deals you have closed or accounts you have grown.",
+        "Practise a mock cold call or sales pitch out loud.",
+        "Be ready to talk numbers: quota attainment, deal size, conversion rate."
+      ]
+    },
+    "Content Writer": {
+      "focus": [
+        "Writing samples across formats (blog, web copy, social)",
+        "SEO and keyword research basics",
+        "Editing and proofreading discipline",
+        "Content strategy and audience awareness",
+        "Familiarity with a CMS (e.g., WordPress)"
+      ],
+      "questions": [
+        "Walk me through your process for researching and writing an article.",
+        "How do you optimize a piece of content for SEO without keyword-stuffing?",
+        "How do you adapt your tone for different audiences or brand voices?",
+        "Tell me about a piece of content that performed particularly well.",
+        "How do you handle tight deadlines across multiple writing assignments?"
+      ],
+      "prep": [
+        "Bring a portfolio of 3-5 varied writing samples.",
+        "Practise basic keyword research using a free SEO tool.",
+        "Be ready to edit a sample paragraph live to show your editing process."
+      ]
+    },
+    "Staff Nurse": {
+      "focus": [
+        "Fundamentals of nursing and patient safety",
+        "Medication administration and calculations",
+        "Basic Life Support and emergency response",
+        "Infection control and sterile technique",
+        "State Nursing Council registration and documentation"
+      ],
+      "questions": [
+        "Explain the five rights of medication administration.",
+        "How do you prioritise when three patients need you at once?",
+        "Steps of Basic Life Support for an adult.",
+        "How do you prevent catheter-associated infections?",
+        "Describe a time you handled a distressed patient or relative."
+      ],
+      "prep": [
+        "Revise drug dose calculations until you can do them without a calculator.",
+        "Keep your registration, internship log and BLS certificate ready.",
+        "Practise a clear SBAR handover out loud."
+      ]
+    },
+    "Pharmacist": {
+      "focus": [
+        "Pharmacology and drug interactions",
+        "Dispensing accuracy and prescription verification",
+        "Drugs and Cosmetics Act and pharmacy practice rules",
+        "Pharmacovigilance and adverse drug reaction reporting",
+        "GMP, QA and QC basics for industry roles"
+      ],
+      "questions": [
+        "How do you handle an illegible or doubtful prescription?",
+        "What is the difference between QA and QC?",
+        "Name the high-alert medicines and the checks you apply.",
+        "How is an adverse drug reaction reported?",
+        "How do you store insulin and vaccines?"
+      ],
+      "prep": [
+        "Decide between hospital, retail and industry tracks early; interviews differ.",
+        "Revise top-200 drug classes with indications and key interactions.",
+        "Keep your pharmacy council registration details ready."
+      ]
+    },
+    "Electrical Engineer": {
+      "focus": [
+        "Power systems and protection",
+        "Electrical machines and drives",
+        "Control systems and PLC / SCADA basics",
+        "Circuit theory and network analysis",
+        "Safety standards and AutoCAD Electrical / ETAP"
+      ],
+      "questions": [
+        "Why is a transformer rated in kVA and not kW?",
+        "Explain the working of an induction motor and its starting methods.",
+        "What are the types of faults in a power system?",
+        "What does a protection relay do and how is it coordinated?",
+        "How do you size a cable for a given load?"
+      ],
+      "prep": [
+        "Revise machines and power systems from your own notes before any formula sheet.",
+        "Learn one simulation tool (ETAP or MATLAB) well enough to show a project.",
+        "Be able to explain your final year project from single line diagram to results."
+      ]
+    },
+    "Electronics Engineer": {
+      "focus": [
+        "Embedded C and microcontroller peripherals",
+        "Digital electronics and Verilog / VHDL",
+        "Analog circuits and op-amps",
+        "Communication protocols (I2C, SPI, UART, CAN)",
+        "PCB design and lab debugging"
+      ],
+      "questions": [
+        "What does the volatile keyword do and when do you need it?",
+        "Compare I2C and SPI.",
+        "Design a debounce circuit or routine for a push button.",
+        "Explain setup and hold time.",
+        "How would you debug a board that does not boot?"
+      ],
+      "prep": [
+        "Build and demo one hardware project end to end (schematic, board, firmware).",
+        "Practise Embedded C questions on pointers, bit operations and interrupts.",
+        "Revise timing, flip-flops and finite state machines for digital rounds."
+      ]
+    }
+  },
+  "drives_last_checked": "2026-09-25"
+}
